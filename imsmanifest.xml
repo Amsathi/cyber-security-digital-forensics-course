@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest identifier="CSDF_90H" version="1.0" xmlns="http://www.imsproject.org/xsd/imscp_rootv1p1p2" xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_rootv1p2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.imsproject.org/xsd/imscp_rootv1p1p2 imscp_rootv1p1p2.xsd http://www.adlnet.org/xsd/adlcp_rootv1p2 adlcp_rootv1p2.xsd">
+<metadata><schema>ADL SCORM</schema><schemaversion>1.2</schemaversion></metadata>
+<organizations default="ORG1"><organization identifier="ORG1"><title>Cyber Security and Digital Forensics</title><item identifier="ITEM1" identifierref="RES1" isvisible="true"><title>Module 3: Cyber threats and attacks</title><adlcp:masteryscore>60</adlcp:masteryscore></item></organization></organizations>
+<resources><resource identifier="RES1" type="webcontent" adlcp:scormtype="sco" href="scorm.html">
+<file href="assessments/question_bank/module_3_questions.docx"/>
+<file href="assets/css/book.css"/>
+<file href="assets/fonts/inter.woff2"/>
+<file href="assets/fonts/serif-i.woff2"/>
+<file href="assets/fonts/serif.woff2"/>
+<file href="assets/js/captions_3.js"/>
+<file href="assets/js/config.js"/>
+<file href="assets/js/core.js"/>
+<file href="assets/js/labkit.js"/>
+<file href="assets/js/lms.js"/>
+<file href="assets/js/search.js"/>
+<file href="assets/js/widgets.js"/>
+<file href="chapters/chapter_3_1.html"/>
+<file href="chapters/chapter_3_2.html"/>
+<file href="chapters/chapter_3_3.html"/>
+<file href="chapters/chapter_3_4.html"/>
+<file href="chapters/module_3.html"/>
+<file href="index.html"/>
+<file href="scorm.html"/>
+<file href="videos/module_3/video_3_1.jpg"/>
+<file href="videos/module_3/video_3_1.mp4"/>
+<file href="videos/module_3/video_3_1.vtt"/>
+<file href="videos/module_3/video_3_2.jpg"/>
+<file href="videos/module_3/video_3_2.mp4"/>
+<file href="videos/module_3/video_3_2.vtt"/>
+<file href="videos/module_3/video_3_3.jpg"/>
+<file href="videos/module_3/video_3_3.mp4"/>
+<file href="videos/module_3/video_3_3.vtt"/>
+<file href="videos/module_3/video_3_4.jpg"/>
+<file href="videos/module_3/video_3_4.mp4"/>
+<file href="videos/module_3/video_3_4.vtt"/>
+<file href="virtual_labs/lab_3a/index.html"/>
+<file href="virtual_labs/lab_3a/lab.js"/>
+<file href="virtual_labs/lab_3b/index.html"/>
+<file href="virtual_labs/lab_3b/lab.js"/>
+<file href="virtual_labs/lab_3c/engine.js"/>
+<file href="virtual_labs/lab_3c/index.html"/>
+<file href="virtual_labs/lab_3c/lab.js"/>
+<file href="virtual_labs/module_3_lab_manual.docx"/>
+</resource></resources>
+</manifest>

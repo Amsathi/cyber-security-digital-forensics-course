@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>3.4 Network, insider and new threats</title>
+<link rel="stylesheet" href="../assets/css/book.css"></head><body data-root="../">
+<div class="top"><a href="../index.html">Cyber Security and Digital Forensics</a><span class="sp"></span><a href="module_3.html">Module 3</a><button id="searchb">Search</button><button id="printb">Print</button></div>
+<dialog id="searchd" style="width:min(640px,92vw);border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)"><div class="row"><label style="flex:1">Search the textbook<input id="sq" type="search" style="width:100%" autocomplete="off"></label><button id="sx">Close</button></div><div id="hits"></div></dialog>
+<header class="hero"><div class="in"><p style="font-size:16px;margin:0 0 8px"><a style="color:#fff" href="module_3.html">Module 3: Cyber threats and attacks</a></p><h1>Chapter 3.4<br>Network, insider and new threats</h1><p>Some attacks block the road, some listen on the road, and some are already inside the house.</p><p style="font-size:16px;margin-top:14px">Study time: 1 hour</p></div></header>
+<div class="wrap"><nav class="toc" aria-label="In this chapter"><ol><li><a href="#start">3.4.1 Start here</a></li><li><a href="#dos">3.4.2 Denial of service</a></li><li><a href="#mitm">3.4.3 Man-in-the-middle and public Wi-Fi</a></li><li><a href="#insider">3.4.4 Insider threats</a></li><li><a href="#iot">3.4.5 Smart devices (IoT)</a></li><li><a href="#deepfake">3.4.6 Deepfakes and AI scams</a></li><li><a href="#match">3.4.7 Match the threat to its first defence</a></li><li><a href="#cases">3.4.8 Real cases</a></li><li><a href="#industry">3.4.9 How professionals do it</a></li><li><a href="#mistakes">3.4.10 Common mistakes</a></li><li><a href="#summary">3.4.11 Summary</a></li><li><a href="#check">3.4.12 Quick check</a></li></ol></nav><main class="page"><section class="sec" id="start"><h2>3.4.1 Start here</h2>
+<div class="box goals"><div class="lab">After this chapter you can</div>
+<ul>
+<li>Explain a denial of service attack and calculate its effect.</li>
+<li>Say what a man-in-the-middle can and cannot see on public Wi-Fi.</li>
+<li>Tell apart three kinds of insider.</li>
+<li>Give the first defence for smart devices and for deepfake scams.</li>
+</ul>
+</div>
+<p><strong>You need to know already:</strong> routers and servers (Chapter 2.2), and HTTPS (Chapter 2.4).</p>
+<div class="box story"><div class="lab">Everyday example</div>
+<p><strong>The ticket counter.</strong> A counter can serve 10 people a minute. A gang sends 200 people who only ask silly questions. Nothing is stolen and nothing is broken, but real passengers miss the train. That is denial of service.</p>
+</div>
+<div class="vid" id="video"><p class="ui">Watch: Network, insider and new threats (5 min 1 s)</p><video controls preload="metadata" playsinline data-cap="3.4" poster="../videos/module_3/video_3_4.jpg" src="../videos/module_3/video_3_4.mp4"></video><p class="small verr" hidden>The video could not load. Check that the videos folder was uploaded too. The transcript below has everything.</p><details><summary>Read the transcript</summary><p>Welcome to Chapter 3.4, the last chapter of this module. Some attacks block the road. Some listen on the road. And some are already inside the house.</p><p>Imagine a ticket counter that serves ten people a minute. A gang sends two hundred people who ask silly questions. Nothing is stolen. Nothing is broken. But real passengers miss their train. This is denial of service. When the traffic comes from many devices together, we call it distributed denial of service, or DDoS.</p><p>Let us calculate. A server handles 1,000 requests a second. 300 come from real users. 5,000 come from bots. The total is 5,300. So only about 19 percent of requests are served. Eighty one of every hundred real customers are turned away.</p><p>Here is the simulator from your chapter, with the same numbers. You can see 18.9 percent. Now I turn on a filter that removes 95 percent of the bot traffic. Everyone is served again. Companies buy this kind of cleaning service from large networks.</p><p>Where do all these bots come from? They are ordinary cameras, routers, and computers that were infected. Together they are called a botnet. In 2016, malware called Mirai tried just 62 common usernames and passwords, and captured a huge number of devices. So change the default password on your camera and router. It takes three minutes.</p><p>Next, the man in the middle. You send a postcard, and the postman can read it. That is HTTP. You send a sealed cover, and he sees only the address. That is HTTPS.</p><p>You join a free Wi-Fi network at a railway station. The hotspot belongs to a thief. With HTTP, the thief sees everything, even the password. With HTTPS, only the site name is visible. The rest is scrambled. But if you ignore the certificate warning, the thief can open everything again. So never click past that warning.</p><p>Some threats already have a key. They are called insiders, and there are three kinds. The malicious insider harms on purpose, such as a clerk who sells the customer list. The careless insider makes a mistake, such as sending the salary file to the wrong person. The compromised insider has a stolen account. The thief looks like a real employee. Two rules help. Give each person only the access that the job needs. This is called least privilege. And close the account on the day a person leaves.</p><p>Finally, deepfakes. In July 2023, a retired official in Kozhikode got a call from a former colleague who needed money for surgery. On a video call, the face and voice matched. He sent 40,000 rupees. Then he was asked for 35,000 more. He became doubtful, and called the colleague&#x27;s old number. The colleague said, I never called you. It was a deepfake, a face and voice made by AI.</p><p>So what should you do? Do not search for strange blinking or bad lips. Fakes get better every month. Check the person. End the call. Ring the number that you already have. If money is already lost, call 1930 at once, and report at cybercrime dot gov dot in. The sooner you call, the better the chance of stopping the money.</p><p>How do professionals watch for all this? Here are four techniques used in real companies. One, a baseline. The team learns what a normal day looks like. An alert rings when traffic jumps far above it. Two, traffic cleaning. During a flood, all traffic first passes through a large network that drops the bots. Three, watching habits. If an employee who works from nine to five downloads every file at two in the morning, someone should ask why. Four, an exit checklist. On the last working day, accounts are closed, devices are returned, and shared passwords are changed.</p><p>Let us match each threat with its first defence. Say the answer before I do. A flood of fake visitors? Filter the traffic. A thief on public Wi-Fi? Use HTTPS, and never ignore a warning. A careless or angry insider? Give the least access needed. A hacked camera? Change the default password, and update it. A fake voice or a fake face? Hang up, and call the number you already know.</p><p>Let us finish the module. Denial of service blocks real users. Never click past a certificate warning. Give the least access, and change default passwords. And when a face asks for money, hang up, and call back. Now do the quick check, and then take the module test. Well done.</p></details></div></section><section class="sec" id="dos"><h2>3.4.2 Denial of service</h2>
+<div class="box tip"><div class="lab">Remember</div>
+<p><strong>Denial of service (DoS)</strong> means sending so much traffic that real users cannot get in. <strong>DDoS</strong> means the traffic comes from <em>many</em> devices at once. The first D is for <em>distributed</em>.</p>
+</div>
+<p>The devices are usually not the attacker’s own. They are infected cameras, routers and computers, called a <strong>botnet</strong>. Their owners do not know.</p>
+<h3 id="load">Calculate the effect</h3>
+<p>Let a server handle <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>S</mi><annotation encoding="application/x-tex">S</annotation></semantics></math> requests each second. Real users send <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>U</mi><annotation encoding="application/x-tex">U</annotation></semantics></math> and bots send <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>B</mi><annotation encoding="application/x-tex">B</annotation></semantics></math>. If <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>U</mi><mo>+</mo><mi>B</mi></mrow><annotation encoding="application/x-tex">U+B</annotation></semantics></math> is more than <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>S</mi><annotation encoding="application/x-tex">S</annotation></semantics></math>, and the server cannot tell them apart, the share that gets served is:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">Share served</mtext><mo>=</mo><mfrac><mi>S</mi><mrow><mi>U</mi><mo>+</mo><mi>B</mi></mrow></mfrac></mrow><annotation encoding="application/x-tex">\text{Share served}=\frac{S}{U+B}</annotation></semantics></math></p>
+<p><strong>Worked example.</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mo>=</mo><mn>1000</mn></mrow><annotation encoding="application/x-tex">S=1000</annotation></semantics></math>, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>U</mi><mo>=</mo><mn>300</mn></mrow><annotation encoding="application/x-tex">U=300</annotation></semantics></math>, and 500 bots send 10 requests each, so <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi><mo>=</mo><mn>5000</mn></mrow><annotation encoding="application/x-tex">B=5000</annotation></semantics></math>.</p>
+<ul>
+<li>Share served = 1000 ÷ 5300 = 0.189, or <strong>18.9%</strong>.</li>
+<li>About 81 in every 100 real customers are turned away.</li>
+</ul>
+<p>If a filter removes 95% of bot traffic, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi><mo>=</mo><mn>250</mn></mrow><annotation encoding="application/x-tex">B=250</annotation></semantics></math>. The total is 550, below 1000, so everyone is served.</p>
+<div class="act" data-w="ddos">
+
+</div>
+<p><strong>Which part of CIA is hit?</strong> <em>Availability.</em> No data is read or changed.</p>
+</section><section class="sec" id="mitm"><h2>3.4.3 Man-in-the-middle and public Wi-Fi</h2>
+<div class="box tip"><div class="lab">Remember</div>
+<p>A <strong>man-in-the-middle</strong> sits between you and the website, and can read or change what passes.</p>
+</div>
+<div class="box story"><div class="lab">Everyday example</div>
+<p><strong>The postman who reads.</strong> You send a postcard, and the postman can read it. That is HTTP. You send a sealed cover, and he sees only the address. That is HTTPS.</p>
+</div>
+<p>A thief can name a hotspot “Railway_Free_WiFi”. Your phone joins, and all your traffic passes through the thief’s laptop. See what the thief can read.</p>
+<div class="act" data-w="mitm">
+
+</div>
+<p><strong>On public Wi-Fi:</strong></p>
+<ul>
+<li>Never continue past a <strong>certificate warning</strong>. It may mean someone is in the middle.</li>
+<li>Use mobile data for banking.</li>
+<li>Turn off “join open networks automatically”.</li>
+<li>A VPN hides your traffic from the café. The VPN company can still see where you go, so choose with care.</li>
+</ul>
+</section><section class="sec" id="insider"><h2>3.4.4 Insider threats</h2>
+<p>An <strong>insider</strong> already has a key: an employee, a former employee or a contractor.</p>
+<div class="scroll"><table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Kind</th>
+<th>What happens</th>
+<th>Example</th>
+<th>First defence</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Malicious</strong></td>
+<td>Harms on purpose</td>
+<td>A clerk sells the customer list</td>
+<td>Give only needed access; keep logs</td>
+</tr>
+<tr class="even">
+<td><strong>Careless</strong></td>
+<td>Makes a mistake</td>
+<td>Sends the salary file to the wrong person</td>
+<td>Training; warnings before sending</td>
+</tr>
+<tr class="odd">
+<td><strong>Compromised</strong></td>
+<td>Their account is stolen</td>
+<td>A thief logs in as Anjali</td>
+<td>MFA; alerts for odd logins</td>
+</tr>
+</tbody>
+</table></div>
+<p>Two rules stop most insider harm. <strong>Least privilege</strong>: give each person only the access the job needs. <strong>Same-day removal</strong>: close the account the day a person leaves.</p>
+</section><section class="sec" id="iot"><h2>3.4.5 Smart devices (IoT)</h2>
+<p>Cameras, smart TVs, routers and door locks are small computers. Many ship with a password such as <code>admin / admin</code>, and most owners never change it.</p>
+<p><strong>Three-minute hardening:</strong> change the password, update the firmware, and put the devices on the guest Wi-Fi.</p>
+</section><section class="sec" id="deepfake"><h2>3.4.6 Deepfakes and AI scams</h2>
+<div class="box tip"><div class="lab">Remember</div>
+<p>A <strong>deepfake</strong> is a video, picture or voice made by AI to look or sound like a real person.</p>
+</div>
+<p>Do not try to win by staring at the lips or eyes. Fakes improve every month. <strong>Check the person, not the picture:</strong> end the call, and ring the number you already have. Families can also agree a secret word.</p>
+<p>Module 8 covers this in detail. For now, take the call in this case study.</p>
+<div class="act" data-w="story">
+
+</div>
+</section><section class="sec" id="match"><h2>3.4.7 Match the threat to its first defence</h2>
+<div class="act" data-w="sort" data-k="defence">
+
+</div>
+</section><section class="sec" id="cases"><h2>3.4.8 Real cases</h2>
+<div class="box case"><div class="lab">Real case</div>
+<p><strong>Kozhikode, July 2023.</strong> A retired official got a call from a “former colleague” who needed money for his sister’s surgery. On a WhatsApp video call, the face and voice matched. He sent ₹40,000. When ₹35,000 more was asked, he called the colleague’s old number, and learnt the truth. He reported it, and police had the receiving account frozen.</p>
+<p><strong>Lesson:</strong> the old number solved it in one call. <a href="https://www.onmanorama.com/news/kerala/2023/07/17/ai-based-deep-fake-man-conned-kozhikode-account-owner.html" target="_blank" rel="noopener">Onmanorama</a></p>
+</div>
+<div class="box case"><div class="lab">Real case</div>
+<p><strong>Arup, Hong Kong, January 2024.</strong> An employee joined a video meeting with the “finance chief” and several “colleagues”. All were deepfakes. The employee made 15 transfers, worth HK$200 million.</p>
+<p><strong>Lesson:</strong> seeing many familiar faces is not proof. Large payments need a second approval outside the call. <a href="https://www.dezeen.com/2024/05/17/arup-victim-deepfake-video-scam/" target="_blank" rel="noopener">Dezeen</a></p>
+</div>
+<div class="box case"><div class="lab">Real case</div>
+<p><strong>Mirai, 2016.</strong> This malware searched for cameras and routers and tried just 62 common usernames and passwords. The captured devices sent more than 620 gigabits each second at one news site.</p>
+<p><strong>Lesson:</strong> change default passwords. <a href="https://www.cisa.gov/ncas/alerts/TA16-288A" target="_blank" rel="noopener">CISA alert</a></p>
+</div>
+</section><section class="sec" id="industry"><h2>3.4.9 How professionals do it</h2>
+<div class="box industry"><div class="lab">In the workplace</div>
+<ul>
+<li><strong>DDoS protection.</strong> Traffic first passes a large “cleaning” network that drops bots. Names to know: Cloudflare, Akamai, AWS Shield.</li>
+<li><strong>Baseline.</strong> Teams learn what a normal day looks like. An alert fires when traffic is far above it.</li>
+<li><strong>UEBA.</strong> Tools learn each user’s habits and flag odd ones, such as a 2 a.m. download of every file.</li>
+<li><strong>DLP (data loss prevention).</strong> It warns or blocks when customer data is being sent outside.</li>
+<li><strong>Exit checklist.</strong> HR and IT close accounts, collect devices and change shared passwords on the last day.</li>
+<li><strong>Network monitoring tools to know by name:</strong> Wireshark, Zeek, Suricata, Nagios.</li>
+</ul>
+<p><strong>Jobs that use this:</strong> SOC analyst, network support, compliance executive.</p>
+</div>
+</section><section class="sec" id="mistakes"><h2>3.4.10 Common mistakes</h2>
+<div class="box mistake"><div class="lab">Watch out</div>
+<ul>
+<li><strong>Calling every slow site a DDoS.</strong> It may be a festival sale, or a fault. Compare with the normal level first.</li>
+<li><strong>“HTTPS hides everything.”</strong> The Wi-Fi owner can still see <em>which site</em> you visit.</li>
+<li><strong>Thinking insiders are always criminals.</strong> Many are only careless.</li>
+<li><strong>Trusting a face on a screen.</strong> Trust a known number.</li>
+</ul>
+</div>
+</section><section class="sec" id="summary"><h2>3.4.11 Summary</h2>
+<div class="box tip"><div class="lab">Remember</div>
+<ol type="1">
+<li><strong>DoS</strong> hurts availability. <strong>Man-in-the-middle</strong> hurts confidentiality and integrity.</li>
+<li>Never click past a <strong>certificate warning</strong>.</li>
+<li>Insiders are <strong>malicious, careless or compromised</strong>. Use <strong>least privilege</strong>.</li>
+<li>Change <strong>default passwords</strong> on smart devices.</li>
+<li>Deepfake call? <strong>Hang up and call back</strong> on the old number.</li>
+</ol>
+</div>
+</section><section class="sec" id="check"><h2>3.4.12 Quick check</h2><p>Five questions. Finishing them marks this chapter as done.</p><div id="quiz"></div></section><nav class="pager" aria-label="Chapters"><a class="btn" href="chapter_3_3.html">Back: Chapter 3.3</a><a class="btn main" href="module_3.html#test">Next: Module 3 test</a></nav></main></div>
+<script src="../assets/js/config.js"></script><script src="../assets/js/search.js"></script><script src="../assets/js/core.js"></script><script src="../assets/js/captions_3.js"></script><script src="../assets/js/widgets.js"></script><script>window.QS=[{"c": "3.4", "q": "Which part of the CIA triad does denial of service attack?", "a": "Availability", "w": ["Confidentiality", "Integrity", "Identity"], "e": "Nobody reads or changes data. Real users simply cannot get in."}, {"c": "3.4", "q": "A server handles 500 requests a second. Total traffic is 2,000. What share is served?", "a": "25%", "w": ["40%", "75%", "4%"], "e": "500 ÷ 2,000 = 0.25, or 25%."}, {"c": "3.4", "q": "What is a botnet?", "a": "Many infected devices controlled by an attacker", "w": ["A strong Wi-Fi signal", "A robot that repairs networks", "A list of bad passwords"], "e": "Their owners usually do not know that the devices are being used."}, {"c": "3.4", "q": "On café Wi-Fi you open an HTTPS site. What can the Wi-Fi owner still see?", "a": "Which site you visit", "w": ["Your password", "The page contents", "Your messages"], "e": "HTTPS hides the contents. The site name usually remains visible."}, {"c": "3.4", "q": "Your browser shows a certificate warning on public Wi-Fi. What should you do?", "a": "Stop, and use mobile data instead", "w": ["Click Continue quickly", "Turn up the brightness", "Type the password twice"], "e": "The warning may mean someone is between you and the site."}, {"c": "3.4", "q": "An employee sends the salary list to the wrong person by mistake. Which insider type is this?", "a": "Careless", "w": ["Malicious", "Compromised", "External"], "e": "There was no bad intention and no stolen account."}, {"c": "3.4", "q": "What does least privilege mean?", "a": "Give only the access the job needs", "w": ["Give managers all access", "Give new staff no computer", "Give everyone one shared login"], "e": "If the account is misused, the damage stays small."}, {"c": "3.4", "q": "How did Mirai get into so many cameras and routers?", "a": "It tried a short list of default passwords", "w": ["It broke strong encryption", "It bribed the owners", "It used stolen SIM cards"], "e": "It used only 62 common username and password pairs."}, {"c": "3.4", "q": "A friend on a video call urgently asks for money. What is the safest check?", "a": "End the call and ring the old saved number", "w": ["Look for strange blinking", "Ask them to smile", "Send a small amount first"], "e": "Fakes keep improving. A known number is stronger proof than a face."}, {"c": "3.4", "q": "When should the account of a departing employee be closed?", "a": "On the day they leave", "w": ["After the yearly audit", "When someone complains", "After three months"], "e": "An open account is an unused key that anyone may misuse."}];CORE.quiz(document.getElementById("quiz"),QS,{n:5,done(){const s=CORE.get();s.r["3.4"]=1;CORE.save()}})</script>
+</body></html>

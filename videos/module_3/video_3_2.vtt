@@ -1,0 +1,278 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.150
+Welcome to Chapter 3.2, malware.
+
+00:00:02.150 --> 00:00:07.740
+You will learn five types, how each one spreads, and how to check a file before you
+
+00:00:07.740 --> 00:00:08.280
+open it.
+
+00:00:09.180 --> 00:00:13.340
+Nikhil wants a costly game for free. He downloads a cracked copy.
+
+00:00:13.340 --> 00:00:15.390
+The game works, and he is happy.
+
+00:00:15.840 --> 00:00:18.340
+But a hidden program is also running.
+
+00:00:18.340 --> 00:00:21.450
+It copies every password saved in his browser.
+
+00:00:21.450 --> 00:00:24.430
+A week later, his Instagram account is gone.
+
+00:00:24.880 --> 00:00:27.290
+Malware is short for malicious software.
+
+00:00:27.290 --> 00:00:29.700
+It means any program made to cause harm.
+
+00:00:30.600 --> 00:00:34.570
+There are five main types. A virus joins itself to a file.
+
+00:00:34.570 --> 00:00:37.300
+It spreads when someone opens that file.
+
+00:00:37.750 --> 00:00:41.460
+A worm is different. It copies itself across the network.
+
+00:00:41.460 --> 00:00:43.340
+Nobody has to click anything.
+
+00:00:43.790 --> 00:00:47.000
+A trojan pretends to be useful, like Nikhil's game.
+
+00:00:47.000 --> 00:00:48.440
+You let it in yourself.
+
+00:00:48.890 --> 00:00:52.220
+Spyware watches you quietly and steals information.
+
+00:00:52.670 --> 00:00:55.740
+And ransomware locks your files, and asks for money.
+
+00:00:56.640 --> 00:00:59.590
+To tell a virus from a worm, ask one question.
+
+00:00:59.590 --> 00:01:01.380
+Did someone have to open it?
+
+00:01:01.830 --> 00:01:03.360
+If yes, think of a virus.
+
+00:01:03.360 --> 00:01:06.290
+If it spread with no click at all, it is a worm.
+
+00:01:07.190 --> 00:01:10.400
+Why are worms so frightening? Because of doubling.
+
+00:01:10.400 --> 00:01:14.310
+Suppose each infected computer infects one more every minute.
+
+00:01:14.760 --> 00:01:16.850
+One becomes two. Two become four.
+
+00:01:16.850 --> 00:01:19.960
+After ten minutes, you have two to the power ten.
+
+00:01:19.960 --> 00:01:22.930
+That is one thousand and twenty four computers.
+
+00:01:23.380 --> 00:01:25.880
+But patched computers cannot be infected.
+
+00:01:25.880 --> 00:01:28.740
+So updates slow the worm down, and can stop it.
+
+00:01:29.640 --> 00:01:33.870
+Here is the simulator from your chapter. Each square is one computer.
+
+00:01:33.870 --> 00:01:36.140
+Blue ones are patched. I press start.
+
+00:01:36.590 --> 00:01:38.050
+Watch the orange squares.
+
+00:01:38.050 --> 00:01:40.950
+The curve is slow at first, and then it shoots up.
+
+00:01:41.400 --> 00:01:45.140
+Now I disconnect the network. The spread stops at once.
+
+00:01:45.140 --> 00:01:49.150
+This is what a security team does first in a real outbreak.
+
+00:01:49.150 --> 00:01:50.040
+They isolate.
+
+00:01:50.940 --> 00:01:53.420
+Ransomware is rarely one sudden click.
+
+00:01:53.420 --> 00:01:57.020
+First, the thief enters, often through a phishing link.
+
+00:01:57.470 --> 00:02:00.090
+Then he settles in, so that he can come back.
+
+00:02:00.540 --> 00:02:02.740
+He looks around for servers and backups.
+
+00:02:03.190 --> 00:02:05.090
+He steals copies of your files.
+
+00:02:05.540 --> 00:02:08.050
+Only at the end does he lock everything.
+
+00:02:08.500 --> 00:02:12.920
+This can take days. So a team that is watching has time to stop him.
+
+00:02:12.920 --> 00:02:18.250
+And an offline backup, one that is not connected, lets you recover without paying.
+
+00:02:19.150 --> 00:02:24.670
+A real case from India. In November 2022, AIIMS Delhi was attacked.
+
+00:02:24.670 --> 00:02:30.350
+Five servers were hit, and about 1.3 terabytes of data was encrypted.
+
+00:02:30.800 --> 00:02:34.860
+The government said the cause was improper network segmentation.
+
+00:02:34.860 --> 00:02:39.610
+In simple words, the network was not divided into separate protected parts.
+
+00:02:40.060 --> 00:02:43.890
+The data came back from a backup server that was not affected.
+
+00:02:43.890 --> 00:02:46.780
+So, divide the network, and keep a safe backup.
+
+00:02:47.680 --> 00:02:49.710
+Now, how do you check a file?
+
+00:02:49.710 --> 00:02:52.800
+Every file has a fingerprint, called a hash.
+
+00:02:52.800 --> 00:02:55.880
+Here is the SHA-256 hash of a short message.
+
+00:02:56.330 --> 00:03:01.040
+I change only one digit. One thousand rupees becomes nine thousand.
+
+00:03:01.040 --> 00:03:04.280
+Look, the fingerprint is completely different.
+
+00:03:04.730 --> 00:03:09.920
+So if your download's hash is not the same as the one on the maker's website, it is
+
+00:03:09.920 --> 00:03:11.990
+not the same file. Do not run it.
+
+00:03:12.890 --> 00:03:17.840
+A service like VirusTotal asks many antivirus engines about one file.
+
+00:03:18.290 --> 00:03:21.960
+If many engines agree, the file is very likely malicious.
+
+00:03:22.410 --> 00:03:25.950
+If only one engine complains, it may be a false alarm.
+
+00:03:25.950 --> 00:03:27.330
+Look for other clues.
+
+00:03:27.780 --> 00:03:31.560
+And zero does not mean safe. New malware also scores zero.
+
+00:03:32.010 --> 00:03:36.010
+One warning. Do not upload private files. Others may see them.
+
+00:03:36.010 --> 00:03:37.560
+Search the hash instead.
+
+00:03:38.460 --> 00:03:43.130
+Let us see this in Lab 3B. This setup file came from a download forum.
+
+00:03:43.130 --> 00:03:44.660
+The name looks correct.
+
+00:03:45.110 --> 00:03:48.740
+I calculate its hash, and compare it with the maker's hash.
+
+00:03:48.740 --> 00:03:51.450
+They differ. Somebody has changed this file.
+
+00:03:51.900 --> 00:03:54.270
+The scan report shows zero engines.
+
+00:03:54.270 --> 00:03:58.410
+A careless person would say, it is safe. You now know better.
+
+00:03:58.410 --> 00:04:00.650
+The correct answer is suspicious.
+
+00:04:01.550 --> 00:04:03.890
+Now, how do professionals fight malware?
+
+00:04:03.890 --> 00:04:06.710
+Here are four techniques used in real companies.
+
+00:04:07.160 --> 00:04:09.830
+One, EDR. It watches what programs do.
+
+00:04:09.830 --> 00:04:15.250
+If a program starts locking hundreds of files, EDR stops it and cuts off that
+
+00:04:15.250 --> 00:04:15.880
+computer.
+
+00:04:16.330 --> 00:04:17.370
+Two, a sandbox.
+
+00:04:17.370 --> 00:04:22.780
+A doubtful file is opened inside a sealed practice computer, so it cannot hurt
+
+00:04:22.780 --> 00:04:23.270
+anyone.
+
+00:04:23.720 --> 00:04:25.080
+Three, segmentation.
+
+00:04:25.080 --> 00:04:30.060
+Billing, accounts, and guest Wi-Fi stay on separate parts of the network.
+
+00:04:30.060 --> 00:04:33.400
+A fire in one room does not burn the whole house.
+
+00:04:33.850 --> 00:04:34.870
+Four, sharing.
+
+00:04:34.870 --> 00:04:39.860
+When one team finds a bad hash or a bad website, it warns the others.
+
+00:04:39.860 --> 00:04:42.750
+In India, CERT-In publishes such alerts.
+
+00:04:43.200 --> 00:04:48.450
+If you enjoy this work, look for jobs such as SOC analyst or IT support.
+
+00:04:49.350 --> 00:04:52.820
+Let us repeat the main points. A virus needs a click.
+
+00:04:52.820 --> 00:04:54.190
+A worm spreads alone.
+
+00:04:54.640 --> 00:04:58.840
+Update your system, avoid cracked software, and keep an offline backup.
+
+00:04:59.290 --> 00:05:01.170
+Different hash, different file.
+
+00:05:01.170 --> 00:05:03.540
+And zero detections does not mean safe.
+
+00:05:03.990 --> 00:05:06.930
+Now do the quick check, and then try Lab 3B.
+

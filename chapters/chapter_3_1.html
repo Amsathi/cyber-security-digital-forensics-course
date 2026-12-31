@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>3.1 Social engineering</title>
+<link rel="stylesheet" href="../assets/css/book.css"></head><body data-root="../">
+<div class="top"><a href="../index.html">Cyber Security and Digital Forensics</a><span class="sp"></span><a href="module_3.html">Module 3</a><button id="searchb">Search</button><button id="printb">Print</button></div>
+<dialog id="searchd" style="width:min(640px,92vw);border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)"><div class="row"><label style="flex:1">Search the textbook<input id="sq" type="search" style="width:100%" autocomplete="off"></label><button id="sx">Close</button></div><div id="hits"></div></dialog>
+<header class="hero"><div class="in"><p style="font-size:16px;margin:0 0 8px"><a style="color:#fff" href="module_3.html">Module 3: Cyber threats and attacks</a></p><h1>Chapter 3.1<br>Social engineering</h1><p>Most attackers do not break the computer. They trick the person who uses it.</p><p style="font-size:16px;margin-top:14px">Study time: 1.5 hours, then Lab 3A</p></div></header>
+<div class="wrap"><nav class="toc" aria-label="In this chapter"><ol><li><a href="#start">3.1.1 Start here</a></li><li><a href="#what">3.1.2 What social engineering is</a></li><li><a href="#types">3.1.3 The five types</a></li><li><a href="#why">3.1.4 Why clever people fall for it</a></li><li><a href="#read">3.1.5 How to read a doubtful email</a></li><li><a href="#cases">3.1.6 Real cases</a></li><li><a href="#industry">3.1.7 How professionals do it</a></li><li><a href="#maths">3.1.8 A little maths: is our filter good?</a></li><li><a href="#mistakes">3.1.9 Common mistakes</a></li><li><a href="#summary">3.1.10 Summary</a></li><li><a href="#check">3.1.11 Quick check</a></li><li><a href="#lab3A">3.1.12 Lab 3A</a></li></ol></nav><main class="page"><section class="sec" id="start"><h2>3.1.1 Start here</h2>
+<div class="box goals"><div class="lab">After this chapter you can</div>
+<ul>
+<li>Explain what social engineering is, in one sentence.</li>
+<li>Tell phishing, spear phishing, vishing, smishing and pretexting apart.</li>
+<li>Name the feeling an attacker is using on you.</li>
+<li>Check a doubtful email in five steps.</li>
+</ul>
+</div>
+<p><strong>You need to know already:</strong> what email is, and what a website address looks like (Module 2).</p>
+<div class="box story"><div class="lab">Everyday example</div>
+<p><strong>The locked house.</strong> You buy the best lock for your front door. A stranger rings the bell, wears a gas company shirt and says, “Madam, there is a gas leak. Please open quickly.” You open the door yourself. The lock was perfect. The trick worked on <em>you</em>. That is social engineering.</p>
+</div>
+<div class="vid" id="video"><p class="ui">Watch: Social engineering, tricking the person (5 min 9 s)</p><video controls preload="metadata" playsinline data-cap="3.1" poster="../videos/module_3/video_3_1.jpg" src="../videos/module_3/video_3_1.mp4"></video><p class="small verr" hidden>The video could not load. Check that the videos folder was uploaded too. The transcript below has everything.</p><details><summary>Read the transcript</summary><p>Welcome to Chapter 3.1, social engineering. In the next few minutes, you will learn how attackers trick people, and how to stop them.</p><p>Think of a house with the best lock in town. A stranger rings the bell. He wears a gas company shirt. He says, madam, there is a gas leak, please open quickly. And you open the door yourself. The lock did its job. The trick worked on you. That is social engineering.</p><p>Here is the definition to remember. Social engineering means tricking a person into giving away information, money, or access. Notice the word person. The attacker does not need to break the computer.</p><p>Most of these attacks have four steps. Step one, research. The attacker learns your name, your job, or your bank. Step two, the hook. You get a message that looks real. Step three, pressure. The message creates fear, hurry, or greed. Step four, harvest. The attacker takes the password or the money. You have the most control at step three. So here is the golden rule. When you feel hurried, stop.</p><p>Now, five types. Phishing is a fake message sent to many people, like fishing with a wide net. Spear phishing is made for one person. A spear has one target. Vishing is phishing by voice call. V for voice. Smishing is phishing by SMS or chat. S for SMS. And pretexting is a false story used to win your trust, such as, I am from the IT team.</p><p>Let us try one. Arun gets a phone call. Sir, your KYC has expired. Your account closes today. Read me the code I sent. Pause and think. Which type is it? It is a voice call, so it is vishing. The false story about KYC is the pretext. The buttons being pressed are fear and hurry. And the code is an OTP. Never read an OTP to anyone.</p><p>Why do clever people fall for this? Because attackers press emotional buttons. Fear. Your account will be blocked. Hurry. You have only thirty minutes. Authority. This is the bank, or the police. Greed. You have won a prize. Trust. I am your friend, this is my new number. And kindness. Please help, it is an emergency. Falling for a trick does not mean that you are foolish. It means you are human. So report it quickly.</p><p>Now the most useful skill in this chapter. Reading a web address. Look at this one. It begins with the name of the bank, so it looks safe. But the real owner is at the end, just before the first single slash. Here the owner is secure-login dot example. It is not the bank. Attackers put the famous name in front, because your eye lands there. Read the end, not the beginning.</p><p>For any doubtful email, use five checks. One, the sender. Read the full address, not only the name. Two, the request. Does it want a password, an OTP, or money? Three, the link. See where it really goes. Four, the attachment. Were you expecting it? Five, a second channel. If you are not sure, call the person on a number you already have.</p><p>Let us use these checks in the virtual lab. This is the practice inbox of Nila Basket, our invented online grocery shop. This email says that a password expires today. First, the sender. The name says NilaMail Support. But the address ends in mail-verify dot example. That is not our company. Next, I press show real address. The link starts with our company name, but it also ends in mail-verify dot example. The same trick you just learnt. I open the header. DMARC says fail. That is one more clue. So I choose phishing. The lab tells me at once whether I am right, and which clues I missed.</p><p>Now a real case. Between 2013 and 2015, one man sent fake invoices to two large American internet companies. He used the name of a real supplier. The companies sent him more than 120 million dollars. No computer was hacked. What would have stopped it? One phone call to the real supplier. In good companies, any change of bank details is checked by calling a known number. This is called the call-back rule.</p><p>In a good office, three habits stop most of these attacks. First, a report button. One press sends the mail to the security team, and they remove it from every inbox. Second, the call-back rule. New bank details are always confirmed on a number already on file. Third, two people for every payment. One enters it, and another approves it.</p><p>Let us finish with three points. Social engineering tricks people, not machines. Hurry, plus a secret or money, means stop. Read the end of the address, and check through a second channel. Now do the quick check, and then open Lab 3A. See you in the next chapter.</p></details></div></section><section class="sec" id="what"><h2>3.1.2 What social engineering is</h2>
+<div class="box tip"><div class="lab">Remember</div>
+<p><strong>Social engineering</strong> is tricking a person into giving away information, money or access.</p>
+</div>
+<p>Why do attackers like it? A strong password system can take years to break. A worried person can give away the password in one minute.</p>
+<p>An attack usually has four steps.</p>
+<ul class="flow">
+<li><strong>Research</strong> Learn a name, a job, a bank</li>
+<li><strong>Hook</strong> Send a message that looks real</li>
+<li><strong>Pressure</strong> Create fear, hurry or greed</li>
+<li><strong>Harvest</strong> Take the password or money</li>
+</ul>
+<p>Break any one step and the attack fails. You have most control at step 3. <strong>When you feel hurried, stop.</strong></p>
+</section><section class="sec" id="types"><h2>3.1.3 The five types</h2>
+<div class="scroll"><table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Type</th>
+<th>Simple meaning</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Phishing</strong></td>
+<td>A fake message sent to many people</td>
+<td>“Your bank account is blocked. Click here.”</td>
+</tr>
+<tr class="even">
+<td><strong>Spear phishing</strong></td>
+<td>A fake message made for one person</td>
+<td>“Anjali, please pay the Vayal Farms bill today.”</td>
+</tr>
+<tr class="odd">
+<td><strong>Vishing</strong></td>
+<td>Phishing by <strong>v</strong>oice call</td>
+<td>“I am calling from your bank. Tell me the OTP.”</td>
+</tr>
+<tr class="even">
+<td><strong>Smishing</strong></td>
+<td>Phishing by <strong>S</strong>MS or chat</td>
+<td>“Your parcel is held. Pay ₹25 here.”</td>
+</tr>
+<tr class="odd">
+<td><strong>Pretexting</strong></td>
+<td>A made-up story to win trust</td>
+<td>“I am from the IT team. I need to test your login.”</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Easy way to remember:</strong> <strong>v</strong>ishing = <strong>v</strong>oice. <strong>S</strong>mishing = <strong>S</strong>MS. <strong>Spear</strong> = one target, like a spear. <strong>Pretext</strong> = a false story.</p>
+<p>One attack often mixes types. A smishing message gives a phone number. When you call, the vishing begins, with a pretext.</p>
+<div class="box story"><div class="lab">Everyday example</div>
+<p><strong>The OTP call.</strong> Arun, a student, gets a call. “Sir, your KYC has expired. Your account will close today. I have sent a code. Read it to me to continue.” The code is an OTP for a payment. It is <em>vishing</em>, with the <em>pretext</em> of KYC. The pressure is <em>fear</em> and <em>hurry</em>.</p>
+</div>
+<div class="act" data-w="sort" data-k="tricks">
+
+</div>
+</section><section class="sec" id="why"><h2>3.1.4 Why clever people fall for it</h2>
+<p>Attackers press emotional buttons. These are the six most common.</p>
+<div class="scroll"><table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Button</th>
+<th>What they say</th>
+<th>What to tell yourself</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Fear</strong></td>
+<td>“Your account will be blocked”</td>
+<td>Real problems can wait five minutes</td>
+</tr>
+<tr class="even">
+<td><strong>Hurry</strong></td>
+<td>“Within 30 minutes”</td>
+<td>Hurry is a warning sign</td>
+</tr>
+<tr class="odd">
+<td><strong>Authority</strong></td>
+<td>“This is the bank / police / your boss”</td>
+<td>Anyone can claim a title</td>
+</tr>
+<tr class="even">
+<td><strong>Greed</strong></td>
+<td>“You won ₹25 lakh”</td>
+<td>I did not enter any contest</td>
+</tr>
+<tr class="odd">
+<td><strong>Trust</strong></td>
+<td>“I am your friend, new number”</td>
+<td>I will call the old number</td>
+</tr>
+<tr class="even">
+<td><strong>Kindness</strong></td>
+<td>“Please help, it is an emergency”</td>
+<td>I will help after I check</td>
+</tr>
+</tbody>
+</table></div>
+<p>Falling for a trick does not mean a person is stupid. Tired, busy and helpful people are easy targets. So report quickly, and never shame the person who clicked.</p>
+</section><section class="sec" id="read"><h2>3.1.5 How to read a doubtful email</h2>
+<figure>
+<svg viewBox="0 0 720 370" role="img" aria-label="A phishing email with four warning signs marked: false sender, hurry, false link and dangerous attachment"><rect x="24" y="20" width="430" height="330" rx="8" fill="var(--bg)" stroke="var(--mute)"/><g font-size="15"><text x="44" y="54" font-weight="700" font-size="18">Your account will be blocked</text><text x="44" y="86">From: Malabar Bank</text><text x="44" y="108">alert@malabarbank-kyc.example</text><line x1="44" x2="434" y1="126" y2="126" stroke="var(--line)"/><text x="44" y="156">Dear customer,</text><text x="44" y="184">Update your KYC within 2 hours or your</text><text x="44" y="206">account will be closed.</text><rect x="44" y="230" width="150" height="38" rx="6" fill="var(--s1)"/><text x="119" y="254" text-anchor="middle" font-weight="600" style="fill:#fff">Update now</text><text x="44" y="316">Attachment: KYC_form.pdf.exe</text></g><g stroke="var(--s2)" stroke-width="2.5" fill="none"><rect x="38" y="92" width="238" height="24" rx="4"/><rect x="38" y="167" width="300" height="48" rx="4"/><rect x="38" y="224" width="162" height="50" rx="8"/><rect x="38" y="298" width="226" height="26" rx="4"/><path d="M276 104H490M338 191H490M200 249H490M264 311H490"/></g><g font-size="15" font-weight="600"><text x="498" y="100">1. Not the bank's domain</text><text x="498" y="186">2. Fear and hurry</text><text x="498" y="244">3. Button hides the</text><text x="498" y="263">real address</text><text x="498" y="306">4. A program, not</text><text x="498" y="325">a PDF</text></g></svg>
+
+<figcaption>
+The same email, seen by a trained eye. The company and addresses are invented.
+</figcaption>
+</figure>
+<p>Use these five steps, in this order.</p>
+<ol type="1">
+<li><strong>Sender.</strong> Read the full address, not only the name. Anyone can type any name.</li>
+<li><strong>Request.</strong> Does it want a password, OTP, money or a file opened?</li>
+<li><strong>Link.</strong> Hold the mouse over it, or press and hold on a phone. Read where it <em>really</em> goes.</li>
+<li><strong>Attachment.</strong> Were you expecting it? Watch for names like <code>bill.pdf.exe</code>.</li>
+<li><strong>Second channel.</strong> Still unsure? Call the person on a number you <em>already</em> have.</li>
+</ol>
+<h3 id="domain">Reading the true domain</h3>
+<p>The true owner of a web address is found just before the first single slash. Look at the <strong>last two parts</strong> of that name.</p>
+<ul>
+<li><code>https://malabarbank.example/login</code> belongs to <strong>malabarbank.example</strong>. This is the bank.</li>
+<li><code>https://malabarbank.example.secure-login.example/login</code> belongs to <strong>secure-login.example</strong>. This is <em>not</em> the bank.</li>
+</ul>
+<p>Attackers put the famous name at the front, where your eye lands. <strong>Read the end, not the beginning.</strong> Some endings have two parts, such as <code>.co.in</code>. Then look at the last three.</p>
+<h3 id="auth">Three checks the mail system does</h3>
+<p>Your mail system does its own checks and writes the results in the email’s hidden <strong>header</strong>.</p>
+<div class="scroll"><table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Check</th>
+<th>Question it answers</th>
+<th>Everyday comparison</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>SPF</strong></td>
+<td>Is this server allowed to send for this domain?</td>
+<td>Is this courier on the approved list?</td>
+</tr>
+<tr class="even">
+<td><strong>DKIM</strong></td>
+<td>Was the message signed and left unchanged?</td>
+<td>Is the seal on the envelope unbroken?</td>
+</tr>
+<tr class="odd">
+<td><strong>DMARC</strong></td>
+<td>Does the sender you see match, and what should we do if not?</td>
+<td>The office rule: accept, hold or refuse</td>
+</tr>
+</tbody>
+</table></div>
+<div class="box mistake"><div class="lab">Watch out</div>
+<p><strong>“SPF passed, so it is safe.”</strong> Wrong. A pass only proves which domain sent the mail. A thief can own a domain or a free mail account, and pass every check.</p>
+</div>
+</section><section class="sec" id="cases"><h2>3.1.6 Real cases</h2>
+<div class="box case"><div class="lab">Real case</div>
+<p><strong>Fake invoices worth over $120 million.</strong> Between about 2013 and 2015, Evaldas Rimasauskas registered a company with the same name as a real hardware maker. He emailed staff at two large US internet companies and told them to send payments to his bank accounts. They did. He was sentenced to five years in prison in 2019.</p>
+<p><strong>Lesson:</strong> no computer was hacked. One phone call to the known supplier would have stopped it. <a href="https://www.justice.gov/usao-sdny/pr/lithuanian-man-sentenced-5-years-prison-theft-over-120-million-fraudulent-business" target="_blank" rel="noopener">US Department of Justice</a></p>
+</div>
+<div class="box case"><div class="lab">Real case</div>
+<p><strong>India’s yearly loss.</strong> In 2025, Indians reported about 28 lakh cybercrime cases and lost at least ₹22,495 crore. About three quarters of the money went to fake investment schemes, which run on trust and greed. <a href="https://theprint.in/india/cybercrime-saw-24-spike-in-2025-indians-lost-rs-22495-crore-mainly-in-investment-scams/2859930" target="_blank" rel="noopener">ThePrint, citing Ministry of Home Affairs data</a></p>
+</div>
+</section><section class="sec" id="industry"><h2>3.1.7 How professionals do it</h2>
+<div class="box industry"><div class="lab">In the workplace</div>
+<ul>
+<li><strong>Report button.</strong> Staff press one button and the email goes to the security team’s <em>abuse mailbox</em>. A SOC analyst checks it and removes the same email from every inbox.</li>
+<li><strong>Call-back rule.</strong> Any change of bank details is confirmed by calling a number already on file.</li>
+<li><strong>Two-person payment.</strong> One person enters a payment. Another approves it.</li>
+<li><strong>Practice phishing.</strong> Companies send harmless fake phishing to staff and teach those who click.</li>
+<li><strong>Tools to know by name:</strong> Microsoft Defender for Office 365, Proofpoint, Google Workspace security, and the free, open-source Gophish for practice campaigns <em>with written permission</em>.</li>
+</ul>
+<p><strong>Jobs that use this:</strong> SOC analyst, fraud analyst, security awareness executive.</p>
+</div>
+</section><section class="sec" id="maths"><h2>3.1.8 A little maths: is our filter good?</h2>
+<p>A mail filter makes two kinds of mistake. It can <strong>miss</strong> a phishing mail, or <strong>block</strong> a good one. Two numbers measure this.</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">Precision</mtext><mo>=</mo><mfrac><mtext mathvariant="normal">phishing correctly blocked</mtext><mtext mathvariant="normal">everything blocked</mtext></mfrac><mspace width="2.0em"></mspace><mtext mathvariant="normal">Recall</mtext><mo>=</mo><mfrac><mtext mathvariant="normal">phishing correctly blocked</mtext><mtext mathvariant="normal">all phishing that arrived</mtext></mfrac></mrow><annotation encoding="application/x-tex">\text{Precision}=\frac{\text{phishing correctly blocked}}{\text{everything blocked}}\qquad \text{Recall}=\frac{\text{phishing correctly blocked}}{\text{all phishing that arrived}}</annotation></semantics></math></p>
+<p><strong>Worked example.</strong> 50 phishing mails arrive. The filter blocks 45 mails. Of these, 40 are phishing and 5 are good mails.</p>
+<ul>
+<li>Precision = 40 ÷ 45 = 0.889, or <strong>88.9%</strong>. About one block in nine was a mistake.</li>
+<li>Recall = 40 ÷ 50 = <strong>80%</strong>. Ten phishing mails got through.</li>
+</ul>
+<p><strong>Remember:</strong> precision asks “Were we right when we blocked?” Recall asks “Did we catch them all?”</p>
+</section><section class="sec" id="mistakes"><h2>3.1.9 Common mistakes</h2>
+<div class="box mistake"><div class="lab">Watch out</div>
+<ul>
+<li><strong>Trusting the display name.</strong> “State Bank” is only typed text. Read the address.</li>
+<li><strong>Trusting the padlock.</strong> HTTPS means the line is private. A thief can also have a padlock.</li>
+<li><strong>Looking only for bad spelling.</strong> Many fake mails are now written perfectly, and real customers make spelling mistakes.</li>
+<li><strong>Replying to check.</strong> Your reply goes to the thief. Use a different channel.</li>
+<li><strong>Deleting it quietly.</strong> Report it first. Your colleague may be next.</li>
+</ul>
+</div>
+</section><section class="sec" id="summary"><h2>3.1.10 Summary</h2>
+<div class="box tip"><div class="lab">Remember</div>
+<ol type="1">
+<li>Social engineering tricks <strong>people</strong>, not machines.</li>
+<li>Vishing is voice, smishing is SMS, spear phishing has one target, pretexting is a false story.</li>
+<li><strong>Hurry + a secret or money = stop.</strong></li>
+<li>Read the <strong>end</strong> of the web address.</li>
+<li>Check through a <strong>second channel</strong> you already know.</li>
+</ol>
+</div>
+</section><section class="sec" id="check"><h2>3.1.11 Quick check</h2><p>Five questions. Finishing them marks this chapter as done.</p><div id="quiz"></div></section><section class="labcard" id="lab3A"><h3>Lab 3A: Phishing inbox</h3><p>Sort 12 emails into genuine and phishing, mark the clues, then tune a mail filter.</p><p>Your best score: <strong data-score="3A">Not done</strong></p><div class="row"><a class="btn" href="../virtual_labs/lab_3a/index.html">Open the lab</a><button class="noprint" data-openlab="../virtual_labs/lab_3a/index.html">Open the lab on this page</button></div></section><nav class="pager" aria-label="Chapters"><a class="btn" href="module_3.html">Back: Module 3 overview</a><a class="btn main" href="chapter_3_2.html">Next: Chapter 3.2: Malware</a></nav></main></div>
+<script src="../assets/js/config.js"></script><script src="../assets/js/search.js"></script><script src="../assets/js/core.js"></script><script src="../assets/js/captions_3.js"></script><script src="../assets/js/widgets.js"></script><script>window.QS=[{"c": "3.1", "q": "What does social engineering attack first?", "a": "The person using the computer", "w": ["The computer's processor", "The internet cable", "The antivirus program"], "e": "It tricks a person into giving access. The machine may be working perfectly."}, {"c": "3.1", "q": "A caller says, \"I am from your bank. Read me the OTP.\" What is this called?", "a": "Vishing", "w": ["Smishing", "Spear phishing by email", "A worm"], "e": "V is for voice. Smishing uses SMS or chat."}, {"c": "3.1", "q": "An email uses Anjali's name, her job and her real supplier's name. What type is it?", "a": "Spear phishing", "w": ["Ordinary bulk phishing", "Vishing", "Brute force"], "e": "It is made for one chosen person, like a spear with one target."}, {"c": "3.1", "q": "Who owns the address https://malabarbank.example.secure-login.example/kyc ?", "a": "secure-login.example", "w": ["malabarbank.example", "example.secure-login", "kyc"], "e": "Read the last two parts before the first single slash: secure-login.example. The bank's name in front is bait."}, {"c": "3.1", "q": "An email passes SPF, DKIM and DMARC. What does that prove?", "a": "It really came from the domain shown", "w": ["The sender is honest", "The attachment is clean", "The request is genuine"], "e": "A thief can own a domain and pass all three. The checks prove origin, not honesty."}, {"c": "3.1", "q": "Your \"manager\" emails from a new address and wants an urgent, secret payment. What is the best first step?", "a": "Call the manager on the number you already have", "w": ["Reply and ask if it is really them", "Pay a small part first", "Call the number given in the email"], "e": "Use a second channel you already trust. A reply, or the number in the email, reaches the thief."}, {"c": "3.1", "q": "\"Your account closes in 30 minutes.\" Which two buttons is the attacker pressing?", "a": "Fear and hurry", "w": ["Greed and kindness", "Trust and greed", "Kindness and authority"], "e": "Losing the account is fear. The time limit is hurry."}, {"c": "3.1", "q": "A filter blocks 45 mails: 40 phishing and 5 good. 50 phishing mails had arrived. What is the recall?", "a": "80%", "w": ["88.9%", "90%", "11.1%"], "e": "Recall = phishing caught ÷ all phishing = 40 ÷ 50 = 80%. The 88.9% is precision (40 ÷ 45)."}, {"c": "3.1", "q": "A man in a courier uniform tells reception a false story to get inside. Which word fits best?", "a": "Pretexting", "w": ["Smishing", "Ransomware", "Spoofed SPF"], "e": "A pretext is a made-up story used to win trust."}, {"c": "3.1", "q": "You clicked a bad link at work and typed your password. What should you do first?", "a": "Report it and change the password at once", "w": ["Delete the email and stay quiet", "Wait to see if anything happens", "Restart the computer and continue"], "e": "Early reporting lets the team lock the account before the thief uses it."}];CORE.quiz(document.getElementById("quiz"),QS,{n:5,done(){const s=CORE.get();s.r["3.1"]=1;CORE.save()}})</script>
+</body></html>

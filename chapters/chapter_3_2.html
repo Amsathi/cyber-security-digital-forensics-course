@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>3.2 Malware</title>
+<link rel="stylesheet" href="../assets/css/book.css"></head><body data-root="../">
+<div class="top"><a href="../index.html">Cyber Security and Digital Forensics</a><span class="sp"></span><a href="module_3.html">Module 3</a><button id="searchb">Search</button><button id="printb">Print</button></div>
+<dialog id="searchd" style="width:min(640px,92vw);border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)"><div class="row"><label style="flex:1">Search the textbook<input id="sq" type="search" style="width:100%" autocomplete="off"></label><button id="sx">Close</button></div><div id="hits"></div></dialog>
+<header class="hero"><div class="in"><p style="font-size:16px;margin:0 0 8px"><a style="color:#fff" href="module_3.html">Module 3: Cyber threats and attacks</a></p><h1>Chapter 3.2<br>Malware</h1><p>Malware is software written to harm you. Learn how each type spreads, and you know how to stop it.</p><p style="font-size:16px;margin-top:14px">Study time: 1 hour, then Lab 3B</p></div></header>
+<div class="wrap"><nav class="toc" aria-label="In this chapter"><ol><li><a href="#start">3.2.1 Start here</a></li><li><a href="#types">3.2.2 The five types</a></li><li><a href="#spread">3.2.3 How malware gets in</a></li><li><a href="#ransom">3.2.4 Ransomware, step by step</a></li><li><a href="#hash">3.2.5 Checking a file: hash and scan</a></li><li><a href="#cases">3.2.6 Real cases</a></li><li><a href="#industry">3.2.7 How professionals do it</a></li><li><a href="#mistakes">3.2.8 Common mistakes</a></li><li><a href="#summary">3.2.9 Summary</a></li><li><a href="#check">3.2.10 Quick check</a></li><li><a href="#lab3B">3.2.11 Lab 3B</a></li></ol></nav><main class="page"><section class="sec" id="start"><h2>3.2.1 Start here</h2>
+<div class="box goals"><div class="lab">After this chapter you can</div>
+<ul>
+<li>Say what malware is, and tell the five main types apart.</li>
+<li>Explain four common ways it enters a computer.</li>
+<li>Describe a ransomware attack step by step.</li>
+<li>Use a file hash and a scan report to judge a file.</li>
+</ul>
+</div>
+<p><strong>You need to know already:</strong> files and programs (Chapter 2.1), and phishing (Chapter 3.1).</p>
+<div class="box story"><div class="lab">Everyday example</div>
+<p><strong>The free game.</strong> Nikhil wants a paid game for free. He downloads a “cracked” copy. The game runs, so he is happy. But a hidden program is also running. It copies the passwords saved in his browser. A week later his Instagram is gone. The game was the gift. The thief was inside it.</p>
+</div>
+<div class="vid" id="video"><p class="ui">Watch: Malware, how it spreads and how to stop it (5 min 7 s)</p><video controls preload="metadata" playsinline data-cap="3.2" poster="../videos/module_3/video_3_2.jpg" src="../videos/module_3/video_3_2.mp4"></video><p class="small verr" hidden>The video could not load. Check that the videos folder was uploaded too. The transcript below has everything.</p><details><summary>Read the transcript</summary><p>Welcome to Chapter 3.2, malware. You will learn five types, how each one spreads, and how to check a file before you open it.</p><p>Nikhil wants a costly game for free. He downloads a cracked copy. The game works, and he is happy. But a hidden program is also running. It copies every password saved in his browser. A week later, his Instagram account is gone. Malware is short for malicious software. It means any program made to cause harm.</p><p>There are five main types. A virus joins itself to a file. It spreads when someone opens that file. A worm is different. It copies itself across the network. Nobody has to click anything. A trojan pretends to be useful, like Nikhil&#x27;s game. You let it in yourself. Spyware watches you quietly and steals information. And ransomware locks your files, and asks for money.</p><p>To tell a virus from a worm, ask one question. Did someone have to open it? If yes, think of a virus. If it spread with no click at all, it is a worm.</p><p>Why are worms so frightening? Because of doubling. Suppose each infected computer infects one more every minute. One becomes two. Two become four. After ten minutes, you have two to the power ten. That is one thousand and twenty four computers. But patched computers cannot be infected. So updates slow the worm down, and can stop it.</p><p>Here is the simulator from your chapter. Each square is one computer. Blue ones are patched. I press start. Watch the orange squares. The curve is slow at first, and then it shoots up. Now I disconnect the network. The spread stops at once. This is what a security team does first in a real outbreak. They isolate.</p><p>Ransomware is rarely one sudden click. First, the thief enters, often through a phishing link. Then he settles in, so that he can come back. He looks around for servers and backups. He steals copies of your files. Only at the end does he lock everything. This can take days. So a team that is watching has time to stop him. And an offline backup, one that is not connected, lets you recover without paying.</p><p>A real case from India. In November 2022, AIIMS Delhi was attacked. Five servers were hit, and about 1.3 terabytes of data was encrypted. The government said the cause was improper network segmentation. In simple words, the network was not divided into separate protected parts. The data came back from a backup server that was not affected. So, divide the network, and keep a safe backup.</p><p>Now, how do you check a file? Every file has a fingerprint, called a hash. Here is the SHA-256 hash of a short message. I change only one digit. One thousand rupees becomes nine thousand. Look, the fingerprint is completely different. So if your download&#x27;s hash is not the same as the one on the maker&#x27;s website, it is not the same file. Do not run it.</p><p>A service like VirusTotal asks many antivirus engines about one file. If many engines agree, the file is very likely malicious. If only one engine complains, it may be a false alarm. Look for other clues. And zero does not mean safe. New malware also scores zero. One warning. Do not upload private files. Others may see them. Search the hash instead.</p><p>Let us see this in Lab 3B. This setup file came from a download forum. The name looks correct. I calculate its hash, and compare it with the maker&#x27;s hash. They differ. Somebody has changed this file. The scan report shows zero engines. A careless person would say, it is safe. You now know better. The correct answer is suspicious.</p><p>Now, how do professionals fight malware? Here are four techniques used in real companies. One, EDR. It watches what programs do. If a program starts locking hundreds of files, EDR stops it and cuts off that computer. Two, a sandbox. A doubtful file is opened inside a sealed practice computer, so it cannot hurt anyone. Three, segmentation. Billing, accounts, and guest Wi-Fi stay on separate parts of the network. A fire in one room does not burn the whole house. Four, sharing. When one team finds a bad hash or a bad website, it warns the others. In India, CERT-In publishes such alerts. If you enjoy this work, look for jobs such as SOC analyst or IT support.</p><p>Let us repeat the main points. A virus needs a click. A worm spreads alone. Update your system, avoid cracked software, and keep an offline backup. Different hash, different file. And zero detections does not mean safe. Now do the quick check, and then try Lab 3B.</p></details></div></section><section class="sec" id="types"><h2>3.2.2 The five types</h2>
+<div class="box tip"><div class="lab">Remember</div>
+<p><strong>Malware</strong> is short for <em>malicious software</em>: any program made to cause harm.</p>
+</div>
+<div class="scroll"><table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Type</th>
+<th>Simple meaning</th>
+<th>How it spreads</th>
+<th>Compare it to</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Virus</strong></td>
+<td>Attaches itself to a file</td>
+<td>When you open that file</td>
+<td>A cold, passed on by contact</td>
+</tr>
+<tr class="even">
+<td><strong>Worm</strong></td>
+<td>Copies itself across a network</td>
+<td><strong>By itself</strong>, no click needed</td>
+<td>Fire jumping from house to house</td>
+</tr>
+<tr class="odd">
+<td><strong>Trojan</strong></td>
+<td>Pretends to be something useful</td>
+<td>You install it yourself</td>
+<td>A gift box with a thief inside</td>
+</tr>
+<tr class="even">
+<td><strong>Spyware</strong></td>
+<td>Watches and steals quietly</td>
+<td>Often inside a trojan</td>
+<td>A hidden camera</td>
+</tr>
+<tr class="odd">
+<td><strong>Ransomware</strong></td>
+<td>Locks your files and demands money</td>
+<td>Phishing, weak passwords, old software</td>
+<td>A thief who changes your locks</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The question that separates them:</strong> <em>Did someone have to open it?</em> A virus needs you to open a file. A worm does not need you at all.</p>
+<p>One program can be two types. WannaCry was ransomware that spread like a worm.</p>
+<div class="act" data-w="sort" data-k="malware">
+
+</div>
+</section><section class="sec" id="spread"><h2>3.2.3 How malware gets in</h2>
+<ol type="1">
+<li><strong>Email:</strong> an attachment or link. A document may ask you to “Enable content”, which lets hidden code run.</li>
+<li><strong>Downloads:</strong> cracked software, fake updates, apps from outside the official store.</li>
+<li><strong>Old software:</strong> a known hole that nobody patched.</li>
+<li><strong>USB drives:</strong> found, borrowed or shared.</li>
+</ol>
+<div class="box story"><div class="lab">Everyday example</div>
+<p><strong>The print shop.</strong> Many students plug the same pen drive into the print shop computer, then into the college lab. One infected computer can reach every drive that touches it, and every drive can reach a new computer.</p>
+</div>
+<h3 id="growth">Why worms are so fast</h3>
+<p>Suppose every infected computer infects 1 more each minute. The number doubles every minute.</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><msub><mi>N</mi><mn>0</mn></msub><mo>×</mo><msup><mn>2</mn><mi>t</mi></msup></mrow><annotation encoding="application/x-tex">N(t)=N_0\times 2^{t}</annotation></semantics></math></p>
+<p>Here <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>N</mi><mn>0</mn></msub><annotation encoding="application/x-tex">N_0</annotation></semantics></math> is the number at the start and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math> is the minutes passed.</p>
+<p><strong>Worked example.</strong> Start with 1 computer. After 10 minutes, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo>=</mo><mn>1</mn><mo>×</mo><msup><mn>2</mn><mn>10</mn></msup><mo>=</mo><mn>1</mn><mo>,</mo><mn>024</mn></mrow><annotation encoding="application/x-tex">N = 1\times2^{10} = 1{,}024</annotation></semantics></math> computers. Real networks slow this down, because patched computers cannot be infected. Try it.</p>
+<div class="act" data-w="spread">
+
+</div>
+</section><section class="sec" id="ransom"><h2>3.2.4 Ransomware, step by step</h2>
+<p>Ransomware is rarely one sudden click. The attacker is often inside for days. That gives defenders time, if they are watching.</p>
+<div class="act" data-w="stages">
+
+</div>
+<p><strong>Should you pay?</strong> Police and security agencies advise against it. Payment does not guarantee your files, and it funds the next attack. The real protection is a <strong>backup that is kept offline</strong>.</p>
+</section><section class="sec" id="hash"><h2>3.2.5 Checking a file: hash and scan</h2>
+<div class="box tip"><div class="lab">Remember</div>
+<p>A <strong>hash</strong> is a fingerprint of a file. Same file, same fingerprint. Change one letter and the fingerprint changes completely.</p>
+</div>
+<p>A common hash is <strong>SHA-256</strong>. It is always 64 characters long, for a small note or a full movie. You will study it fully in Chapter 4.2. For now you need two uses.</p>
+<ul>
+<li><strong>Is my download genuine?</strong> Compare its hash with the one on the maker’s website. If they differ, the file is <em>not</em> the same.</li>
+<li><strong>Is this file known to be bad?</strong> Search its hash in a scanning service such as VirusTotal. You do not have to open the file.</li>
+</ul>
+<div class="act" data-w="hash">
+
+</div>
+<h3 id="scan">Reading a scan report</h3>
+<p>VirusTotal asks many antivirus engines about one file or link. It shows a score such as <strong>38 / 72</strong>: 38 of 72 engines call it bad.</p>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th>Score</th>
+<th>What it suggests</th>
+<th>What to do</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Many engines agree</td>
+<td>Very likely malicious</td>
+<td>Do not open; report</td>
+</tr>
+<tr class="even">
+<td>One or two engines only</td>
+<td>May be a false alarm</td>
+<td>Look at other clues</td>
+</tr>
+<tr class="odd">
+<td>Zero</td>
+<td><strong>Not proof of safety</strong></td>
+<td>New malware also scores zero</td>
+</tr>
+<tr class="even">
+<td>“No match found”</td>
+<td>Nobody has scanned it before</td>
+<td>Treat as unknown</td>
+</tr>
+</tbody>
+</table></div>
+<div class="box mistake"><div class="lab">Watch out</div>
+<p><strong>Uploading private files to a public scanner.</strong> Files you upload can be seen by other users of the service. Search by <strong>hash</strong> first. Never upload a mark list, ID card or office document.</p>
+</div>
+</section><section class="sec" id="cases"><h2>3.2.6 Real cases</h2>
+<div class="box case"><div class="lab">Real case</div>
+<p><strong>WannaCry, May 2017.</strong> This ransomware spread across the world as a worm, using a hole in Windows. In England it affected at least 81 of 236 hospital trusts, and an estimated 19,000 appointments were cancelled. Warnings to install the patch had gone out in March and April. A researcher found a “kill switch” that stopped it.</p>
+<p><strong>Lesson:</strong> basic updates would have prevented it. <a href="https://www.nao.org.uk/press-releases/investigation-wannacry-cyber-attack-and-the-nhs/" target="_blank" rel="noopener">UK National Audit Office</a></p>
+</div>
+<div class="box case"><div class="lab">Real case</div>
+<p><strong>AIIMS Delhi, November 2022.</strong> Five servers were hit and about 1.3 terabytes of data was encrypted. Hospital systems were disrupted, and most services such as registration returned after about two weeks. The government said the cause was <em>improper network segmentation</em>: the network was not divided into separate, protected parts. Data was restored from a backup server that was not affected.</p>
+<p><strong>Lesson:</strong> divide the network, and keep a safe backup. <a href="https://www.thenewsminute.com/article/five-aiims-servers-were-affected-13-tb-data-encrypted-cyber-attack-mos-it-171032" target="_blank" rel="noopener">The News Minute</a></p>
+</div>
+</section><section class="sec" id="industry"><h2>3.2.7 How professionals do it</h2>
+<div class="box industry"><div class="lab">In the workplace</div>
+<ul>
+<li><strong>EDR (endpoint detection and response).</strong> It watches what programs <em>do</em>. If one starts locking hundreds of files, EDR stops it and cuts off the computer.</li>
+<li><strong>Sandbox.</strong> A doubtful file is opened inside a sealed practice computer to see how it behaves.</li>
+<li><strong>Patch cycle.</strong> Updates are tested, then installed on a fixed schedule. Dangerous holes are fixed first.</li>
+<li><strong>Segmentation.</strong> Accounts, billing and guest Wi-Fi are kept on separate parts of the network.</li>
+<li><strong>IOC sharing.</strong> Teams share <em>indicators of compromise</em>, such as bad hashes and domains, so others can block them. In India, CERT-In publishes such alerts.</li>
+<li><strong>Tools to know by name:</strong> Microsoft Defender, CrowdStrike Falcon, Wazuh (free), VirusTotal, Any.Run.</li>
+</ul>
+<p><strong>Jobs that use this:</strong> SOC analyst, IT support, forensic assistant.</p>
+</div>
+</section><section class="sec" id="mistakes"><h2>3.2.8 Common mistakes</h2>
+<div class="box mistake"><div class="lab">Watch out</div>
+<ul>
+<li><strong>“My antivirus is on, so I can open anything.”</strong> It misses new malware.</li>
+<li><strong>“Phones do not get malware.”</strong> A harmful APK file is malware for a phone.</li>
+<li><strong>Switching off an infected computer in panic.</strong> Disconnect it from the network first. Memory holds evidence that is lost at shutdown.</li>
+<li><strong>A backup drive that is always plugged in.</strong> Ransomware locks that too.</li>
+<li><strong>Hidden file endings.</strong> Windows can hide <code>.exe</code>, so <code>bill.pdf.exe</code> looks like <code>bill.pdf</code>. Turn on “File name extensions”.</li>
+</ul>
+</div>
+</section><section class="sec" id="summary"><h2>3.2.9 Summary</h2>
+<div class="box tip"><div class="lab">Remember</div>
+<ol type="1">
+<li><strong>Virus</strong> needs a click. <strong>Worm</strong> spreads alone. <strong>Trojan</strong> pretends. <strong>Spyware</strong> watches. <strong>Ransomware</strong> locks.</li>
+<li>Update, do not use cracked software, and keep an <strong>offline backup</strong>.</li>
+<li>A <strong>hash</strong> is a fingerprint. Different hash, different file.</li>
+<li><strong>Zero detections does not mean safe.</strong></li>
+</ol>
+</div>
+</section><section class="sec" id="check"><h2>3.2.10 Quick check</h2><p>Five questions. Finishing them marks this chapter as done.</p><div id="quiz"></div></section><section class="labcard" id="lab3B"><h3>Lab 3B: Suspicious links and files</h3><p>Check 8 links and 4 files with real hashes and scan reports, then set a company rule.</p><p>Your best score: <strong data-score="3B">Not done</strong></p><div class="row"><a class="btn" href="../virtual_labs/lab_3b/index.html">Open the lab</a><button class="noprint" data-openlab="../virtual_labs/lab_3b/index.html">Open the lab on this page</button></div></section><nav class="pager" aria-label="Chapters"><a class="btn" href="chapter_3_1.html">Back: Chapter 3.1</a><a class="btn main" href="chapter_3_3.html">Next: Chapter 3.3: Account and web attacks</a></nav></main></div>
+<script src="../assets/js/config.js"></script><script src="../assets/js/search.js"></script><script src="../assets/js/core.js"></script><script src="../assets/js/captions_3.js"></script><script src="../assets/js/widgets.js"></script><script>window.QS=[{"c": "3.2", "q": "Which malware can spread across a network without anyone clicking?", "a": "Worm", "w": ["Virus", "Trojan", "Spyware"], "e": "A worm copies itself. A virus needs someone to open the infected file."}, {"c": "3.2", "q": "A free game works well but secretly steals saved passwords. What is the game?", "a": "A trojan", "w": ["A worm", "A patch", "A backup"], "e": "It pretends to be useful while doing harm. The hidden part acts as spyware."}, {"c": "3.2", "q": "Which protection helps most to recover from ransomware without paying?", "a": "A tested backup kept offline", "w": ["A backup drive that is always plugged in", "A longer Wi-Fi name", "A bigger hard disk"], "e": "Ransomware locks connected drives too. Offline copies are out of its reach."}, {"c": "3.2", "q": "Your download's SHA-256 differs from the one on the maker's website. What does it mean?", "a": "The file is not the same as the maker's file", "w": ["The file is certainly a virus", "The file is only slower", "The website needs HTTPS"], "e": "A different hash means a different file. It may be damaged or changed. Do not run it."}, {"c": "3.2", "q": "A new file scores 0 / 72 on a scanner. What is the right conclusion?", "a": "No engine knows it as bad; keep checking", "w": ["It is proved safe", "It is proved malicious", "The scanner is broken"], "e": "Brand new malware also scores zero. Look at the source, the age and the hash."}, {"c": "3.2", "q": "Infections double every minute, starting from 1 computer. How many after 6 minutes?", "a": "64", "w": ["12", "36", "32"], "e": "N = 1 × 2⁶ = 64."}, {"c": "3.2", "q": "What caused the damage at AIIMS Delhi to spread, according to the government?", "a": "Improper network segmentation", "w": ["A power failure", "Too many patients online", "A lost phone"], "e": "The network was not properly divided, so the attackers could reach important servers."}, {"c": "3.2", "q": "Which file name should worry you most?", "a": "salary.pdf.exe", "w": ["salary.pdf", "salary.xlsx", "salary_final_2.pdf"], "e": "Only the last ending counts. It is a program (.exe) dressed as a PDF."}, {"c": "3.2", "q": "An office computer is showing a ransom note. What is the best first action?", "a": "Disconnect it from the network and report", "w": ["Switch it off at the wall", "Pay before the timer ends", "Copy files to a shared drive"], "e": "Disconnecting stops the spread and keeps the memory, which holds evidence."}, {"c": "3.2", "q": "Why search by hash instead of uploading an office document to a public scanner?", "a": "Uploaded files may be seen by others", "w": ["Hashes are always malicious", "Uploading changes the file", "Scanners accept only hashes"], "e": "The hash reveals nothing about the contents, so private data stays private."}];CORE.quiz(document.getElementById("quiz"),QS,{n:5,done(){const s=CORE.get();s.r["3.2"]=1;CORE.save()}})</script>
+</body></html>

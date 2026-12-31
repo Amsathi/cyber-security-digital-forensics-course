@@ -1,0 +1,257 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.880
+Welcome to Chapter 3.4, the last chapter of this module.
+
+00:00:03.880 --> 00:00:07.560
+Some attacks block the road. Some listen on the road.
+
+00:00:07.560 --> 00:00:10.200
+And some are already inside the house.
+
+00:00:11.100 --> 00:00:14.430
+Imagine a ticket counter that serves ten people a minute.
+
+00:00:14.880 --> 00:00:18.780
+A gang sends two hundred people who ask silly questions.
+
+00:00:18.780 --> 00:00:21.360
+Nothing is stolen. Nothing is broken.
+
+00:00:21.360 --> 00:00:23.940
+But real passengers miss their train.
+
+00:00:24.390 --> 00:00:26.160
+This is denial of service.
+
+00:00:26.160 --> 00:00:31.790
+When the traffic comes from many devices together, we call it distributed denial of
+
+00:00:31.790 --> 00:00:32.950
+service, or DDoS.
+
+00:00:33.850 --> 00:00:38.700
+Let us calculate. A server handles 1,000 requests a second.
+
+00:00:38.700 --> 00:00:42.570
+300 come from real users. 5,000 come from bots.
+
+00:00:43.020 --> 00:00:48.390
+The total is 5,300. So only about 19 percent of requests are served.
+
+00:00:48.390 --> 00:00:53.050
+Eighty one of every hundred real customers are turned away.
+
+00:00:53.950 --> 00:00:58.290
+Here is the simulator from your chapter, with the same numbers.
+
+00:00:58.290 --> 00:01:00.010
+You can see 18.9 percent.
+
+00:01:00.460 --> 00:01:05.000
+Now I turn on a filter that removes 95 percent of the bot traffic.
+
+00:01:05.000 --> 00:01:06.720
+Everyone is served again.
+
+00:01:06.720 --> 00:01:11.120
+Companies buy this kind of cleaning service from large networks.
+
+00:01:12.020 --> 00:01:14.070
+Where do all these bots come from?
+
+00:01:14.070 --> 00:01:18.230
+They are ordinary cameras, routers, and computers that were infected.
+
+00:01:18.230 --> 00:01:20.280
+Together they are called a botnet.
+
+00:01:20.730 --> 00:01:27.110
+In 2016, malware called Mirai tried just 62 common usernames and passwords, and
+
+00:01:27.110 --> 00:01:29.860
+captured a huge number of devices.
+
+00:01:30.310 --> 00:01:33.590
+So change the default password on your camera and router.
+
+00:01:33.590 --> 00:01:34.920
+It takes three minutes.
+
+00:01:35.820 --> 00:01:37.790
+Next, the man in the middle.
+
+00:01:37.790 --> 00:01:42.220
+You send a postcard, and the postman can read it. That is HTTP.
+
+00:01:42.670 --> 00:01:47.850
+You send a sealed cover, and he sees only the address. That is HTTPS.
+
+00:01:48.750 --> 00:01:52.560
+You join a free Wi-Fi network at a railway station.
+
+00:01:52.560 --> 00:01:54.880
+The hotspot belongs to a thief.
+
+00:01:54.880 --> 00:01:59.060
+With HTTP, the thief sees everything, even the password.
+
+00:01:59.510 --> 00:02:04.540
+With HTTPS, only the site name is visible. The rest is scrambled.
+
+00:02:04.990 --> 00:02:09.600
+But if you ignore the certificate warning, the thief can open everything again.
+
+00:02:09.600 --> 00:02:11.520
+So never click past that warning.
+
+00:02:12.420 --> 00:02:14.130
+Some threats already have a key.
+
+00:02:14.130 --> 00:02:16.920
+They are called insiders, and there are three kinds.
+
+00:02:17.370 --> 00:02:22.470
+The malicious insider harms on purpose, such as a clerk who sells the customer list.
+
+00:02:22.920 --> 00:02:27.750
+The careless insider makes a mistake, such as sending the salary file to the wrong
+
+00:02:27.750 --> 00:02:28.170
+person.
+
+00:02:28.620 --> 00:02:31.580
+The compromised insider has a stolen account.
+
+00:02:31.580 --> 00:02:34.010
+The thief looks like a real employee.
+
+00:02:34.460 --> 00:02:38.970
+Two rules help. Give each person only the access that the job needs.
+
+00:02:38.970 --> 00:02:41.030
+This is called least privilege.
+
+00:02:41.030 --> 00:02:44.280
+And close the account on the day a person leaves.
+
+00:02:45.180 --> 00:02:46.680
+Finally, deepfakes.
+
+00:02:46.680 --> 00:02:53.320
+In July 2023, a retired official in Kozhikode got a call from a former colleague who
+
+00:02:53.320 --> 00:02:55.290
+needed money for surgery.
+
+00:02:55.740 --> 00:03:00.670
+On a video call, the face and voice matched. He sent 40,000 rupees.
+
+00:03:00.670 --> 00:03:03.170
+Then he was asked for 35,000 more.
+
+00:03:03.170 --> 00:03:07.430
+He became doubtful, and called the colleague's old number.
+
+00:03:07.880 --> 00:03:10.310
+The colleague said, I never called you.
+
+00:03:10.310 --> 00:03:13.240
+It was a deepfake, a face and voice made by AI.
+
+00:03:14.140 --> 00:03:18.420
+So what should you do? Do not search for strange blinking or bad lips.
+
+00:03:18.420 --> 00:03:20.190
+Fakes get better every month.
+
+00:03:20.640 --> 00:03:22.540
+Check the person. End the call.
+
+00:03:22.990 --> 00:03:24.960
+Ring the number that you already have.
+
+00:03:25.410 --> 00:03:31.290
+If money is already lost, call 1930 at once, and report at cybercrime dot gov dot
+
+00:03:31.290 --> 00:03:36.310
+in. The sooner you call, the better the chance of stopping the money.
+
+00:03:37.210 --> 00:03:39.510
+How do professionals watch for all this?
+
+00:03:39.510 --> 00:03:42.280
+Here are four techniques used in real companies.
+
+00:03:42.730 --> 00:03:46.730
+One, a baseline. The team learns what a normal day looks like.
+
+00:03:46.730 --> 00:03:49.750
+An alert rings when traffic jumps far above it.
+
+00:03:50.200 --> 00:03:51.590
+Two, traffic cleaning.
+
+00:03:51.590 --> 00:03:56.590
+During a flood, all traffic first passes through a large network that drops the
+
+00:03:56.590 --> 00:03:56.900
+bots.
+
+00:03:57.350 --> 00:03:58.780
+Three, watching habits.
+
+00:03:58.780 --> 00:04:03.540
+If an employee who works from nine to five downloads every file at two in the
+
+00:04:03.540 --> 00:04:05.520
+morning, someone should ask why.
+
+00:04:05.970 --> 00:04:07.560
+Four, an exit checklist.
+
+00:04:07.560 --> 00:04:12.730
+On the last working day, accounts are closed, devices are returned, and shared
+
+00:04:12.730 --> 00:04:14.190
+passwords are changed.
+
+00:04:15.090 --> 00:04:17.840
+Let us match each threat with its first defence.
+
+00:04:17.840 --> 00:04:19.390
+Say the answer before I do.
+
+00:04:19.840 --> 00:04:22.600
+A flood of fake visitors? Filter the traffic.
+
+00:04:23.050 --> 00:04:28.060
+A thief on public Wi-Fi? Use HTTPS, and never ignore a warning.
+
+00:04:28.510 --> 00:04:32.290
+A careless or angry insider? Give the least access needed.
+
+00:04:32.740 --> 00:04:36.150
+A hacked camera? Change the default password, and update it.
+
+00:04:36.600 --> 00:04:38.340
+A fake voice or a fake face?
+
+00:04:38.340 --> 00:04:41.210
+Hang up, and call the number you already know.
+
+00:04:42.110 --> 00:04:46.250
+Let us finish the module. Denial of service blocks real users.
+
+00:04:46.700 --> 00:04:48.910
+Never click past a certificate warning.
+
+00:04:49.360 --> 00:04:52.440
+Give the least access, and change default passwords.
+
+00:04:52.890 --> 00:04:56.110
+And when a face asks for money, hang up, and call back.
+
+00:04:56.560 --> 00:05:00.380
+Now do the quick check, and then take the module test. Well done.
+
